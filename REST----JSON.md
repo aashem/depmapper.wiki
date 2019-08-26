@@ -1,12 +1,19 @@
-# <INFO>
+# GET /
 if Database has one graph 
 
 
 ![alt text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
+```
+GET /api/mapping/list/          - Returns all graphs
 
-GET /api/mapping/list/
-Returns: 
-```(json) //looks ugly
+GET /api/mappings/list/:name          - Returns graph with :name 
+
+--------------
+
+example: /api/mappings/list/          -This returns all graphs in database
+
+returns: 
+
 [{
         json: {
             elements: {
@@ -197,3 +204,6 @@ Returns:
         id: "5d63a8fb53047f2a4ea5cea2"
     }
 ```
+
+
+## 
