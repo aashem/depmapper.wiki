@@ -6,7 +6,7 @@ if Database has one graph
 
 GET /api/mapping/list/
 Returns: 
-```json
+```(json) //looks ugly
 [{
         json: {
             elements: {
