@@ -219,10 +219,46 @@ api/mapping/list/:id
 
 ID:s are automatically generated in database when graph is posted without ID attribute
 
-TODO "default cy.json() structure"
+default empty graph returned by cytoscape.js
 
-´´´
-´´´
+```
+   style:[ 
+      { 
+         selector:"node",
+         style:{ 
+            label:"data(name)"
+         }
+      },
+      { 
+         selector:"edge",
+         style:{ 
+            curve-style:"bezier",
+            width:"5px",
+            line-color:"rgb(0,0,0)",
+            target-arrow-color:"rgb(0,0,0)",
+            target-arrow-shape:"triangle",
+            label:"data(name)"
+         }
+      }
+   ],
+   zoomingEnabled:true,
+   userZoomingEnabled:true,
+   zoom:1,
+   minZoom:1,
+   maxZoom:10,
+   panningEnabled:true,
+   userPanningEnabled:true,
+   pan:{ 
+      x:0,
+      y:0
+   },
+   boxSelectionEnabled:true,
+   renderer:{ 
+      name:"canvas"
+   },
+   hideEdgesOnViewport:false
+}
+```
 
 
 
