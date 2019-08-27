@@ -1,8 +1,9 @@
-# GET /
-if Database has one graph 
+# GET 
+if database has one graph named Test:
 
 
 ![alt text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
+
 ```
 GET /api/mapping/list/          - Returns all graphs
 
@@ -204,6 +205,54 @@ returns:
         id: "5d63a8fb53047f2a4ea5cea2"
     }
 ```
+# POST
+
+Graphs have two attributes:
+
+    json : ' '
+
+    name : String
+
+    Json contains all the JSON data from the cytoscape cy.json() method
+
+api/mapping/list/:id  
+
+ID:s are automatically generated in database when graph is posted without ID attribute
+
+TODO "default cy.json() structure"
+
+´´´
+´´´
 
 
-## 
+
+# PUT
+
+if we make any changes to Graph that is already saved in the database
+
+![alt text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
+
+#### Change color of NODE 3
+
+![Alt Text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-27%2011-01-13.png?raw=true "graph named: Test")
+
+
+```
+
+api/mapping/list/:id          -Sends graph as JSON and OVERWRITES all changes
+
+ data: {
+                            id: "3",
+                            name: "3",
+                            background - color: "#ea0c0c"
+                        },
+
+changes to : 
+
+data: {
+                            id: "3",
+                            name: "3",
+                            background - color: "#ffd51c"
+                        },
+
+```
