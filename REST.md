@@ -2,7 +2,7 @@
 if database has one graph named Test:
 
 
-![alt text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
+![alt text](https://github.com/aashem/depmapper/blob/master/wiki/Screenshot%20from%202019-08-26%2012-41-18%20(1).png?raw=true "Graph named : Test ")
 
 ```
 GET /api/mapping/list/          - Returns all graphs
@@ -266,11 +266,11 @@ default empty graph returned by cytoscape.js
 
 if we make any changes to Graph that is already saved in the database
 
-![alt text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
+![alt text](https://github.com/aashem/depmapper/blob/master/wiki/Screenshot%20from%202019-08-26%2012-41-18.png?raw=true "Graph named : Test ")
 
 #### Change color of NODE 3
 
-![Alt Text](https://github.com/aashem/depmap-secret/blob/master/Screenshot%20from%202019-08-27%2011-01-13.png?raw=true "graph named: Test")
+![Alt Text](https://github.com/aashem/depmapper/blob/master/wiki/Screenshot%20from%202019-08-27%2011-01-13.png?raw=true "graph named: Test")
 
 
 ```
