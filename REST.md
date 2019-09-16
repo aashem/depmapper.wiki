@@ -7,11 +7,11 @@ if database has one graph named Test:
 ```
 GET /api/mapping/list/          - Returns all graphs
 
-GET /api/mappings/list/:name          - Returns graph with :name 
+GET /api/mapping/list/:name          - Returns graph with :name 
 
 --------------
 
-example: /api/mappings/list/          -This returns all graphs in database
+example: /api/mapping/list/          -This returns all graphs in database
 
 returns: 
 
